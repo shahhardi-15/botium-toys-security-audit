@@ -79,6 +79,7 @@ Botium Toys is a small U.S. toy business with one physical location (office, sto
 4. **Classify and inventory all assets and data**, supporting the NIST CSF *Identify* function and GDPR requirements.
 
 **Priority 2**
+
 5. **Strengthen the password policy** (8+ characters, mixed case, a number, a special character) and deploy a **centralized password manager**.
 6. **Install an intrusion detection system (IDS)**.
 7. **Put legacy system monitoring on a regular schedule** with documented intervention steps.
